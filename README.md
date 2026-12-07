@@ -53,4 +53,4 @@ The program reports **Accuracy**, **Balanced Accuracy**, and **Macro-F1**, and s
 
 ## Acknowledgements
 
-This implementation is developed based on the open-source code of [IceBerg](https://github.com/ZhixunLEE/IceBerg). We sincerely thank the IceBerg authors for making their code publicly available. Additional source-code attributions are retained in the relevant implementation files.
+This implementation is developed based on the open-source code of [IceBerg](https://github.com/ZhixunLEE/IceBerg). We sincerely thank the IceBerg authors for making their code publicly available.
