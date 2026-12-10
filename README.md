@@ -43,8 +43,11 @@ Run training from the project root. For example:
 # Cora with a GCN backbone
 python main.py --dataset Cora --net GCN --imb_ratio 10 --boundary
 
-# CiteSeer with a GraphSAGE backbone
-python main.py --dataset CiteSeer --net SAGE --imb_ratio 20 --boundary
+# CiteSeer with a GCN backbone
+python main.py --dataset CiteSeer --net GCN --imb_ratio 10 --boundary
+
+# PubMed with a GCN backbone
+python main.py --dataset PubMed --net GCN --imb_ratio 10 --boundary
 ```
 
 Change `--dataset` to select a dataset and `--net` to select `GCN`, `GAT`, or `SAGE`. Other training options are defined in `args.py`.
@@ -53,4 +56,4 @@ The program reports **Accuracy**, **Balanced Accuracy**, and **Macro-F1**, and s
 
 ## Acknowledgements
 
-This implementation is developed based on the open-source code of [IceBerg](https://github.com/ZhixunLEE/IceBerg). We sincerely thank the IceBerg authors for making their code publicly available.
+This implementation is developed based on the open-source code of [IceBerg](https://github.com/ZhixunLEE/IceBerg). We sincerely thank the IceBerg authors for making their code publicly available. Additional source-code attributions are retained in the relevant implementation files.
